@@ -1,3 +1,78 @@
 body {
-    background-image:linear-gradient(to bottom right, red, green);
+    background-image:linear-gradient(to top right, red, blue);
+}
+
+
+div.x-scroll-window {
+    overflow-x: scroll;
+    overflow-y: auto;
+    width: 100px;
+    scroll-snap-type: x mandatory;
+    container-type: inline-size;
+}
+
+.x-scroll-window > table {
+    table-layout: auto;
+    width: auto;
+    height: 100%;
+    border-spacing: 0;
+}
+
+.x-scroll-window > table > tbody > tr > td {
+    margin: 0px;
+    padding: 0px;
+    border: 5px solid black;
+    width: 100cqw;
+    min-width: 100cqw;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+}
+
+div.y-scroll-window {
+    overflow-x: auto;
+    overflow-y: scroll;
+    height: 100px;
+    scroll-snap-type: y mandatory;
+    container-type: size;
+}
+
+.y-scroll-window > table {
+    table-layout: auto;
+    width: 100%;
+    height: auto;
+    border-spacing: 0;
+}
+
+.y-scroll-window > table > tbody > tr > td {
+    margin: 0px;
+    padding: 0px;
+    border: 5px solid black;
+    height: 100cqh;
+    min-height: 100cqh;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+}
+
+tr {
+    background-color: white;
+    color: black;
+}
+
+td > p {
+    white-space: nowrap;
+}
+
+td > button {
+    background-color:red;
+    border-radius: 5px;
+}
+
+td > button:active {
+    background-color: blue;
+}
+
+div {
+    border: 5px solid orange;
+    border-radius: 5px;
+    background-color: black;
 }
